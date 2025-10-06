@@ -1,0 +1,10 @@
+customtkinter==5.2.1
+pillow==10.2.0
+sqlite3-api==2.0.1
+pandas==2.2.0
+matplotlib==3.8.2
+numpy==1.26.3
+plyer==2.1.0
+python-dateutil==2.8.2
+pywin32==306
+psutil==5.9.8 
